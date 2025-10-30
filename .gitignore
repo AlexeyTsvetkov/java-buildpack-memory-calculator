@@ -15,3 +15,9 @@
 .idea/
 bin/
 *.iml
+.gradle/
+build/
+out/
+*.log
+*.tmp
+.DS_Store
